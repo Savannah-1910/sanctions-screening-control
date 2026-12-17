@@ -1,0 +1,8 @@
+design_element,expectation,evidence,result
+List coverage,"Screening includes aliases, not only primary names","18,479 alias names screened",Met
+List currency,Daily run uses the latest list version and this is checked,Completeness check C2 compares each run's list version to the latest,Met
+Population completeness,Every active customer reaches the engine every day,"Reconciliation checks C1, C4, C5 run daily against the customer master",Met
+Threshold,Threshold is set on evidence and documented,Sweep 75-100 on planted matches; 93 = highest full-recall threshold (95) minus 2-pt margin,Met
+Spelling variants,Transliteration / romanization variants are matched,Without variant handling recall never exceeds 94%,Met
+Clearance discipline,L1 can clear only on a hard DOB or country conflict,Rule design: uncertain items escalate to L2,Met
+Ownership (50% rule),Entities owned 50%+ by SDNs are identified,Not addressed: no ownership data in scope,Gap - see limitations

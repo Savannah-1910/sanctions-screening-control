@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+~$*
+.DS_Store
+
+# Local notes (not part of the project)
+docs/interview_notes_zh.md

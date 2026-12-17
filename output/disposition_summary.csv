@@ -1,0 +1,12 @@
+,value
+alerts,1485.0
+cleared_at_L1,1334.0
+cleared_at_L1_pct,0.898
+  by FP-DOB,1261.0
+  by FP-COUNTRY,73.0
+escalated_to_L2,151.0
+true_match_alerts,85.0
+true_matches_wrongly_cleared_at_L1,0.0
+true_matches_confirmed_at_L2,85.0
+qa_sample_size,133.0
+qa_exceptions,3.0

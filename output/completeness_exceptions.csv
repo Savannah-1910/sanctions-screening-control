@@ -1,0 +1,36 @@
+check,severity,customer_id,detail
+C1 not screened in latest run,High,C104390,Andrea Martinez
+C1 not screened in latest run,High,C100124,Lorenzo Burgos
+C1 not screened in latest run,High,C107773,Gilberto Roberto Orta Zavala
+C1 not screened in latest run,High,C100438,Roberts-Shepherd LLC
+C1 not screened in latest run,High,C104967,Candice Young
+C1 not screened in latest run,High,C106756,Nathan Oconnell
+C1 not screened in latest run,High,C102159,Rhonda Blake
+C1 not screened in latest run,High,C106209,Sharon Taylor
+C1 not screened in latest run,High,C109582,Patricia Lewis
+C1 not screened in latest run,High,C101946,Teresa Barnes
+C1 not screened in latest run,High,C100180,Vincent Collins
+C1 not screened in latest run,High,C105488,Nicholas Klein
+C2 stale list version,High,C100429,"used 2026-12-09, latest 2026-12-16"
+C2 stale list version,High,C101806,"used 2026-12-09, latest 2026-12-16"
+C2 stale list version,High,C102617,"used 2026-12-09, latest 2026-12-16"
+C2 stale list version,High,C103612,"used 2026-12-09, latest 2026-12-16"
+C2 stale list version,High,C106129,"used 2026-12-09, latest 2026-12-16"
+C2 stale list version,High,C107523,"used 2026-12-09, latest 2026-12-16"
+C3 screened after account opening,Medium,C100613,"opened 2017-03-24, first screened 2017-04-03"
+C3 screened after account opening,Medium,C102718,"opened 2025-09-15, first screened 2025-09-24"
+C3 screened after account opening,Medium,C103615,"opened 2020-08-10, first screened 2020-08-24"
+C3 screened after account opening,Medium,C103920,"opened 2024-08-01, first screened 2024-08-03"
+C3 screened after account opening,Medium,C104042,"opened 2014-05-01, first screened 2014-05-12"
+C3 screened after account opening,Medium,C106776,"opened 2026-03-01, first screened 2026-03-07"
+C3 screened after account opening,Medium,C107502,"opened 2018-05-09, first screened 2018-05-15"
+C3 screened after account opening,Medium,C108853,"opened 2018-02-03, first screened 2018-02-11"
+C4 orphan log record,Low,C919311,Daniel Carter
+C4 orphan log record,Low,C954336,Gregory Rivera
+C4 orphan log record,Low,C975623,Jeremy White
+C4 orphan log record,Low,C919943,Megan Butler
+"C5 renamed, not rescreened",High,C103648,"screened as Oneal-Anderson Inc., now Oneal-Anderson Sexton"
+"C5 renamed, not rescreened",High,C107351,"screened as Hussein Saleh, now Hussein Estes"
+"C5 renamed, not rescreened",High,C107665,"screened as Gao Yan, now Gao Spence"
+"C5 renamed, not rescreened",High,C108452,"screened as Rodriguez, Powell and Jordan LLC, now Rodriguez, Walton"
+"C5 renamed, not rescreened",High,C109896,"screened as Holly Rowe, now Holly Love"

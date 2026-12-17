@@ -1,0 +1,11 @@
+,value
+active_customers,9418.0
+planted_true_matches,85.0
+threshold_max_full_recall_baseline,
+threshold_max_full_recall,95.0
+chosen_threshold,93.0
+alerts,1485.0
+customers_alerted,589.0
+baseline_recall_at_chosen,0.918
+baseline_true_matches_missed_at_chosen,7.0
+baseline_best_recall_any_threshold,0.941

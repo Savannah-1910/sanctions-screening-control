@@ -1,0 +1,53 @@
+matching,threshold,alerts,customers_alerted,true_matches_caught,recall
+baseline (no transliteration handling),75,12580,2835,80,0.9411764705882353
+baseline (no transliteration handling),76,12316,2799,80,0.9411764705882353
+baseline (no transliteration handling),77,10858,2451,80,0.9411764705882353
+baseline (no transliteration handling),78,10430,2396,80,0.9411764705882353
+baseline (no transliteration handling),79,10106,2352,80,0.9411764705882353
+baseline (no transliteration handling),80,9825,2306,80,0.9411764705882353
+baseline (no transliteration handling),81,9270,2121,80,0.9411764705882353
+baseline (no transliteration handling),82,8820,2054,80,0.9411764705882353
+baseline (no transliteration handling),83,8293,1991,80,0.9411764705882353
+baseline (no transliteration handling),84,7649,1913,80,0.9411764705882353
+baseline (no transliteration handling),85,6947,1795,79,0.9294117647058824
+baseline (no transliteration handling),86,6119,1690,79,0.9294117647058824
+baseline (no transliteration handling),87,5425,1574,79,0.9294117647058824
+baseline (no transliteration handling),88,4721,1455,79,0.9294117647058824
+baseline (no transliteration handling),89,3917,1279,79,0.9294117647058824
+baseline (no transliteration handling),90,3041,1108,79,0.9294117647058824
+baseline (no transliteration handling),91,2017,880,78,0.9176470588235294
+baseline (no transliteration handling),92,1367,700,78,0.9176470588235294
+baseline (no transliteration handling),93,921,539,78,0.9176470588235294
+baseline (no transliteration handling),94,721,450,78,0.9176470588235294
+baseline (no transliteration handling),95,608,396,78,0.9176470588235294
+baseline (no transliteration handling),96,236,226,71,0.8352941176470589
+baseline (no transliteration handling),97,206,200,67,0.788235294117647
+baseline (no transliteration handling),98,186,182,61,0.7176470588235294
+baseline (no transliteration handling),99,168,164,55,0.6470588235294118
+baseline (no transliteration handling),100,161,158,49,0.5764705882352941
+with transliteration handling,75,16900,2930,85,1.0
+with transliteration handling,76,16388,2890,85,1.0
+with transliteration handling,77,14587,2551,85,1.0
+with transliteration handling,78,13791,2497,85,1.0
+with transliteration handling,79,13197,2457,85,1.0
+with transliteration handling,80,12765,2416,85,1.0
+with transliteration handling,81,12041,2225,85,1.0
+with transliteration handling,82,11455,2167,85,1.0
+with transliteration handling,83,10717,2097,85,1.0
+with transliteration handling,84,9900,2008,85,1.0
+with transliteration handling,85,9012,1886,85,1.0
+with transliteration handling,86,8022,1772,85,1.0
+with transliteration handling,87,7160,1653,85,1.0
+with transliteration handling,88,6385,1545,85,1.0
+with transliteration handling,89,5405,1370,85,1.0
+with transliteration handling,90,4241,1192,85,1.0
+with transliteration handling,91,2949,941,85,1.0
+with transliteration handling,92,2118,752,85,1.0
+with transliteration handling,93,1485,589,85,1.0
+with transliteration handling,94,1204,481,85,1.0
+with transliteration handling,95,1055,431,85,1.0
+with transliteration handling,96,271,254,80,0.9411764705882353
+with transliteration handling,97,232,219,79,0.9294117647058824
+with transliteration handling,98,213,206,76,0.8941176470588236
+with transliteration handling,99,197,190,73,0.8588235294117647
+with transliteration handling,100,191,185,68,0.8

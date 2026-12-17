@@ -1,0 +1,278 @@
+customer_id,issue,severity,detail
+C100037,Tax form expiring,Medium,W-8BEN-E signed 2023-08-16 expires 2026-12-31
+C100038,Tax form expiring,Medium,W-8BEN-E signed 2023-09-17 expires 2026-12-31
+C100048,Tax form expiring,Medium,W-8BEN signed 2023-06-17 expires 2026-12-31
+C100068,Tax form expiring,Medium,W-8BEN signed 2023-10-18 expires 2026-12-31
+C100130,Tax form expiring,Medium,W-8BEN signed 2023-06-26 expires 2026-12-31
+C100201,Tax form expiring,Medium,W-8BEN signed 2023-09-28 expires 2026-12-31
+C100211,Tax form expiring,Medium,W-8BEN signed 2023-10-10 expires 2026-12-31
+C100386,Tax form expiring,Medium,W-8BEN signed 2023-06-24 expires 2026-12-31
+C100454,Tax form expiring,Medium,W-8BEN signed 2023-12-24 expires 2026-12-31
+C100491,Tax form expiring,Medium,W-8BEN signed 2023-11-23 expires 2026-12-31
+C100500,Tax form expiring,Medium,W-8BEN signed 2023-09-12 expires 2026-12-31
+C100543,Periodic review overdue,Medium,"Low risk, due 2026-03-27, 264 days overdue"
+C100649,Tax form expiring,Medium,W-8BEN signed 2023-11-28 expires 2026-12-31
+C100719,Tax form expiring,Medium,W-8BEN signed 2023-12-14 expires 2026-12-31
+C100725,Tax form expiring,Medium,W-8BEN signed 2023-10-13 expires 2026-12-31
+C100778,Tax form expiring,Medium,W-8BEN-E signed 2023-10-31 expires 2026-12-31
+C100819,Tax form expiring,Medium,W-8BEN signed 2023-08-11 expires 2026-12-31
+C100887,Tax form expiring,Medium,W-8BEN signed 2023-06-20 expires 2026-12-31
+C100891,Tax form expiring,Medium,W-8BEN signed 2023-10-01 expires 2026-12-31
+C100932,Tax form expiring,Medium,W-8BEN signed 2023-07-04 expires 2026-12-31
+C100952,Tax form expiring,Medium,W-8BEN signed 2023-12-29 expires 2026-12-31
+C101021,Tax form expiring,Medium,W-8BEN signed 2023-08-16 expires 2026-12-31
+C101025,Tax form expiring,Medium,W-8BEN signed 2023-11-02 expires 2026-12-31
+C101193,Tax form expiring,Medium,W-8BEN signed 2023-08-10 expires 2026-12-31
+C101232,Beneficial ownership cert missing,High,"Legal entity, no BO certification"
+C101329,Tax form expiring,Medium,W-8BEN signed 2023-08-12 expires 2026-12-31
+C101344,Tax form expiring,Medium,W-8BEN signed 2023-11-13 expires 2026-12-31
+C101376,Tax form expiring,Medium,W-8BEN signed 2023-09-11 expires 2026-12-31
+C101399,Tax form expiring,Medium,W-8BEN signed 2023-09-15 expires 2026-12-31
+C101438,Tax form expiring,Medium,W-8BEN signed 2023-08-08 expires 2026-12-31
+C101471,Tax form expiring,Medium,W-8BEN signed 2023-07-08 expires 2026-12-31
+C101509,Beneficial ownership cert missing,High,"Legal entity, no BO certification"
+C101548,Tax form expiring,Medium,W-8BEN signed 2023-07-29 expires 2026-12-31
+C101553,Tax form expiring,Medium,W-8BEN signed 2023-04-18 expires 2026-12-31
+C101557,PEP without EDD,High,"PEP flagged, no enhanced due diligence on file"
+C101592,Tax form expiring,Medium,W-8BEN signed 2023-06-12 expires 2026-12-31
+C101739,Tax form expiring,Medium,W-8BEN signed 2023-09-15 expires 2026-12-31
+C101771,Tax form expiring,Medium,W-8BEN signed 2023-12-26 expires 2026-12-31
+C101791,Tax form expiring,Medium,W-8BEN-E signed 2023-07-10 expires 2026-12-31
+C101796,Tax form expiring,Medium,W-8BEN signed 2023-12-20 expires 2026-12-31
+C101814,Tax form expiring,Medium,W-8BEN signed 2023-09-01 expires 2026-12-31
+C101822,Beneficial ownership cert missing,High,"Legal entity, no BO certification"
+C101832,Tax form expiring,Medium,W-8BEN signed 2023-12-31 expires 2026-12-31
+C101844,Tax form expiring,Medium,W-8BEN signed 2023-06-06 expires 2026-12-31
+C101852,Tax form expiring,Medium,W-8BEN signed 2023-08-17 expires 2026-12-31
+C101881,Tax form expiring,Medium,W-8BEN signed 2023-08-31 expires 2026-12-31
+C101898,Tax form expiring,Medium,W-8BEN signed 2023-08-11 expires 2026-12-31
+C101903,Tax form expiring,Medium,W-8BEN signed 2023-08-06 expires 2026-12-31
+C101976,Tax form expiring,Medium,W-8BEN signed 2023-09-16 expires 2026-12-31
+C102074,Tax form expiring,Medium,W-8BEN signed 2023-09-14 expires 2026-12-31
+C102082,Tax form expiring,Medium,W-8BEN signed 2023-10-29 expires 2026-12-31
+C102091,Tax form expiring,Medium,W-8BEN signed 2023-11-27 expires 2026-12-31
+C102122,Tax form expiring,Medium,W-8BEN-E signed 2023-11-22 expires 2026-12-31
+C102133,Tax form expiring,Medium,W-8BEN signed 2023-10-26 expires 2026-12-31
+C102171,Tax form expiring,Medium,W-8BEN signed 2023-08-18 expires 2026-12-31
+C102191,Tax form expiring,Medium,W-8BEN signed 2023-11-24 expires 2026-12-31
+C102328,Periodic review overdue,Medium,"Low risk, due 2026-11-25, 21 days overdue"
+C102350,Tax form expiring,Medium,W-8BEN signed 2023-08-23 expires 2026-12-31
+C102399,Tax form expiring,Medium,W-8BEN signed 2023-12-16 expires 2026-12-31
+C102437,Tax form expiring,Medium,W-8BEN signed 2023-12-01 expires 2026-12-31
+C102464,Periodic review overdue,Medium,"Low risk, due 2026-05-24, 206 days overdue"
+C102470,Tax form expiring,Medium,W-8BEN signed 2023-07-10 expires 2026-12-31
+C102485,Tax form expiring,Medium,W-8BEN signed 2023-10-19 expires 2026-12-31
+C102493,Tax form expiring,Medium,W-8BEN signed 2023-04-25 expires 2026-12-31
+C102600,Tax form expiring,Medium,W-8BEN-E signed 2023-08-19 expires 2026-12-31
+C102665,Tax form expiring,Medium,W-8BEN signed 2023-06-06 expires 2026-12-31
+C102686,Periodic review overdue,Medium,"Low risk, due 2026-04-20, 240 days overdue"
+C102765,Tax form expiring,Medium,W-8BEN signed 2023-12-10 expires 2026-12-31
+C102832,Tax form expiring,Medium,W-8BEN-E signed 2023-10-17 expires 2026-12-31
+C102852,PEP without EDD,High,"PEP flagged, no enhanced due diligence on file"
+C102900,Tax form expiring,Medium,W-8BEN signed 2023-07-05 expires 2026-12-31
+C102906,Tax form expiring,Medium,W-8BEN signed 2023-08-07 expires 2026-12-31
+C102926,Tax form expiring,Medium,W-8BEN-E signed 2023-10-22 expires 2026-12-31
+C102987,Tax form expiring,Medium,W-8BEN signed 2023-07-17 expires 2026-12-31
+C102993,Tax form expiring,Medium,W-8BEN signed 2023-06-07 expires 2026-12-31
+C103000,Tax form expiring,Medium,W-8BEN signed 2023-09-28 expires 2026-12-31
+C103033,Tax form expiring,Medium,W-8BEN signed 2023-06-18 expires 2026-12-31
+C103073,Tax form expiring,Medium,W-8BEN signed 2023-06-04 expires 2026-12-31
+C103081,Tax form expiring,Medium,W-8BEN signed 2023-09-19 expires 2026-12-31
+C103094,Tax form expiring,Medium,W-8BEN signed 2023-11-16 expires 2026-12-31
+C103219,Tax form expiring,Medium,W-8BEN signed 2023-11-25 expires 2026-12-31
+C103223,Tax form expiring,Medium,W-8BEN signed 2023-08-08 expires 2026-12-31
+C103239,Tax form expiring,Medium,W-8BEN signed 2023-10-22 expires 2026-12-31
+C103266,Beneficial ownership cert missing,High,"Legal entity, no BO certification"
+C103285,Tax form expiring,Medium,W-8BEN signed 2023-09-09 expires 2026-12-31
+C103390,Tax form expiring,Medium,W-8BEN signed 2023-09-21 expires 2026-12-31
+C103398,Tax form expiring,Medium,W-8BEN-E signed 2023-10-06 expires 2026-12-31
+C103429,Tax form expiring,Medium,W-8BEN signed 2023-08-03 expires 2026-12-31
+C103436,Tax form expiring,Medium,W-8BEN signed 2023-10-20 expires 2026-12-31
+C103458,Tax form expiring,Medium,W-8BEN signed 2023-06-01 expires 2026-12-31
+C103474,Tax form expiring,Medium,W-8BEN signed 2023-12-03 expires 2026-12-31
+C103480,Tax form expiring,Medium,W-8BEN signed 2023-09-02 expires 2026-12-31
+C103564,Tax form expiring,Medium,W-8BEN signed 2023-07-26 expires 2026-12-31
+C103632,Tax form expiring,Medium,W-8BEN signed 2023-10-16 expires 2026-12-31
+C103689,PEP without EDD,High,"PEP flagged, no enhanced due diligence on file"
+C103710,Periodic review overdue,Medium,"Low risk, due 2026-07-07, 162 days overdue"
+C103784,Tax form expiring,Medium,W-8BEN signed 2023-06-10 expires 2026-12-31
+C103787,Tax form expiring,Medium,W-8BEN signed 2023-10-30 expires 2026-12-31
+C103798,Tax form expiring,Medium,W-8BEN signed 2023-10-08 expires 2026-12-31
+C103847,Periodic review overdue,Medium,"Low risk, due 2026-02-22, 297 days overdue"
+C103861,Tax form expiring,Medium,W-8BEN signed 2023-02-05 expires 2026-12-31
+C103921,Tax form expiring,Medium,W-8BEN signed 2023-07-25 expires 2026-12-31
+C103965,Tax form expiring,Medium,W-8BEN signed 2023-11-20 expires 2026-12-31
+C103992,Tax form expiring,Medium,W-8BEN signed 2023-11-21 expires 2026-12-31
+C104034,Tax form expiring,Medium,W-8BEN signed 2023-11-02 expires 2026-12-31
+C104068,Tax form expiring,Medium,W-8BEN signed 2023-06-12 expires 2026-12-31
+C104075,Periodic review overdue,Medium,"Low risk, due 2026-08-01, 137 days overdue"
+C104133,Tax form expiring,Medium,W-8BEN signed 2023-06-18 expires 2026-12-31
+C104137,Tax form expiring,Medium,W-8BEN signed 2023-11-12 expires 2026-12-31
+C104149,Tax form expiring,Medium,W-8BEN signed 2023-11-07 expires 2026-12-31
+C104198,Tax form expiring,Medium,W-8BEN signed 2023-10-02 expires 2026-12-31
+C104229,Tax form expiring,Medium,W-8BEN signed 2023-09-09 expires 2026-12-31
+C104244,Tax form expiring,Medium,W-8BEN signed 2023-08-17 expires 2026-12-31
+C104346,Tax form expiring,Medium,W-8BEN signed 2023-08-12 expires 2026-12-31
+C104351,Tax form expiring,Medium,W-8BEN signed 2023-08-15 expires 2026-12-31
+C104391,Tax form expiring,Medium,W-8BEN signed 2023-06-26 expires 2026-12-31
+C104433,Tax form expiring,Medium,W-8BEN signed 2023-11-06 expires 2026-12-31
+C104443,Tax form expiring,Medium,W-8BEN signed 2023-08-13 expires 2026-12-31
+C104462,Tax form expiring,Medium,W-8BEN signed 2023-06-29 expires 2026-12-31
+C104497,Tax form expiring,Medium,W-8BEN signed 2023-08-08 expires 2026-12-31
+C104505,Tax form expiring,Medium,W-8BEN signed 2023-07-19 expires 2026-12-31
+C104550,Tax form expiring,Medium,W-8BEN-E signed 2023-12-21 expires 2026-12-31
+C104623,Tax form expiring,Medium,W-8BEN signed 2023-11-26 expires 2026-12-31
+C104648,Tax form expiring,Medium,W-8BEN signed 2023-11-19 expires 2026-12-31
+C104660,Tax form expiring,Medium,W-8BEN signed 2023-12-10 expires 2026-12-31
+C104679,Tax form expiring,Medium,W-8BEN signed 2023-08-10 expires 2026-12-31
+C104814,Tax form expiring,Medium,W-8BEN signed 2023-12-09 expires 2026-12-31
+C104896,Beneficial ownership cert missing,High,"Legal entity, no BO certification"
+C104898,Tax form expiring,Medium,W-8BEN signed 2023-11-15 expires 2026-12-31
+C104938,Tax form expiring,Medium,W-8BEN signed 2023-11-29 expires 2026-12-31
+C104991,Tax form expiring,Medium,W-8BEN signed 2023-07-28 expires 2026-12-31
+C105030,Periodic review overdue,Medium,"Low risk, due 2026-07-07, 162 days overdue"
+C105058,Tax form expiring,Medium,W-8BEN-E signed 2023-10-16 expires 2026-12-31
+C105125,Tax form expiring,Medium,W-8BEN signed 2023-07-01 expires 2026-12-31
+C105127,Beneficial ownership cert missing,High,"Legal entity, no BO certification"
+C105153,PEP without EDD,High,"PEP flagged, no enhanced due diligence on file"
+C105178,Tax form expiring,Medium,W-8BEN signed 2023-12-07 expires 2026-12-31
+C105236,Tax form expiring,Medium,W-8BEN signed 2023-11-27 expires 2026-12-31
+C105241,Tax form expiring,Medium,W-8BEN-E signed 2023-08-06 expires 2026-12-31
+C105264,Tax form expiring,Medium,W-8BEN-E signed 2023-10-30 expires 2026-12-31
+C105303,Tax form expiring,Medium,W-8BEN signed 2023-11-30 expires 2026-12-31
+C105304,Periodic review overdue,Medium,"Medium risk, due 2026-07-27, 142 days overdue"
+C105340,Tax form expiring,Medium,W-8BEN signed 2023-06-09 expires 2026-12-31
+C105422,Tax form expiring,Medium,W-8BEN signed 2023-07-08 expires 2026-12-31
+C105466,Tax form expiring,Medium,W-8BEN-E signed 2023-08-24 expires 2026-12-31
+C105467,Tax form expiring,Medium,W-8BEN signed 2023-11-16 expires 2026-12-31
+C105471,Tax form expiring,Medium,W-8BEN signed 2023-09-16 expires 2026-12-31
+C105492,Tax form expiring,Medium,W-8BEN signed 2023-06-30 expires 2026-12-31
+C105556,Tax form expiring,Medium,W-8BEN signed 2023-04-15 expires 2026-12-31
+C105561,Tax form expiring,Medium,W-8BEN signed 2023-09-25 expires 2026-12-31
+C105565,Tax form expiring,Medium,W-8BEN signed 2023-11-01 expires 2026-12-31
+C105626,Tax form expiring,Medium,W-8BEN signed 2023-11-07 expires 2026-12-31
+C105689,Tax form expiring,Medium,W-8BEN signed 2023-07-08 expires 2026-12-31
+C105702,Tax form expiring,Medium,W-8BEN signed 2023-07-14 expires 2026-12-31
+C105742,Tax form expiring,Medium,W-8BEN signed 2023-08-05 expires 2026-12-31
+C105761,Tax form expiring,Medium,W-8BEN signed 2023-12-15 expires 2026-12-31
+C105784,Tax form expiring,Medium,W-8BEN signed 2023-10-31 expires 2026-12-31
+C105795,Tax form expiring,Medium,W-8BEN signed 2023-11-08 expires 2026-12-31
+C105811,Tax form expiring,Medium,W-8BEN signed 2023-04-15 expires 2026-12-31
+C105819,Tax form expiring,Medium,W-8BEN signed 2023-07-03 expires 2026-12-31
+C105851,Tax form expiring,Medium,W-8BEN signed 2023-11-26 expires 2026-12-31
+C105866,Periodic review overdue,Medium,"Low risk, due 2026-07-21, 148 days overdue"
+C105932,Tax form expiring,Medium,W-8BEN signed 2023-09-29 expires 2026-12-31
+C105938,Tax form expiring,Medium,W-8BEN signed 2023-08-05 expires 2026-12-31
+C105980,Tax form expiring,Medium,W-8BEN signed 2023-12-12 expires 2026-12-31
+C106012,Tax form expiring,Medium,W-8BEN signed 2023-06-04 expires 2026-12-31
+C106016,Tax form expiring,Medium,W-8BEN signed 2023-07-23 expires 2026-12-31
+C106161,Tax form expiring,Medium,W-8BEN signed 2023-10-19 expires 2026-12-31
+C106176,Tax form expiring,Medium,W-8BEN signed 2023-10-22 expires 2026-12-31
+C106186,Tax form expiring,Medium,W-8BEN signed 2023-06-18 expires 2026-12-31
+C106257,Tax form expiring,Medium,W-8BEN signed 2023-07-20 expires 2026-12-31
+C106260,Tax form expiring,Medium,W-8BEN signed 2023-12-14 expires 2026-12-31
+C106288,Tax form expiring,Medium,W-8BEN signed 2023-09-11 expires 2026-12-31
+C106396,Periodic review overdue,Medium,"Medium risk, due 2026-09-01, 106 days overdue"
+C106407,Tax form expiring,Medium,W-8BEN signed 2023-06-01 expires 2026-12-31
+C106428,Tax form expiring,Medium,W-8BEN signed 2023-08-10 expires 2026-12-31
+C106435,Tax form expiring,Medium,W-8BEN signed 2023-11-23 expires 2026-12-31
+C106442,Tax form expiring,Medium,W-8BEN signed 2023-10-19 expires 2026-12-31
+C106504,Tax form expiring,Medium,W-8BEN signed 2023-06-22 expires 2026-12-31
+C106577,Tax form expiring,Medium,W-8BEN signed 2023-07-31 expires 2026-12-31
+C106620,Tax form expiring,Medium,W-8BEN signed 2023-12-10 expires 2026-12-31
+C106645,Tax form expiring,Medium,W-8BEN signed 2023-08-07 expires 2026-12-31
+C106659,Tax form expiring,Medium,W-8BEN signed 2023-10-27 expires 2026-12-31
+C106692,Periodic review overdue,Medium,"Low risk, due 2026-03-20, 271 days overdue"
+C106819,Tax form expiring,Medium,W-8BEN signed 2023-10-03 expires 2026-12-31
+C106821,Tax form expiring,Medium,W-8BEN signed 2023-12-23 expires 2026-12-31
+C106930,Tax form expiring,Medium,W-8BEN signed 2023-08-29 expires 2026-12-31
+C106932,Tax form expiring,Medium,W-8BEN signed 2023-10-29 expires 2026-12-31
+C106971,Tax form expiring,Medium,W-8BEN signed 2023-09-18 expires 2026-12-31
+C106985,Tax form expiring,Medium,W-8BEN signed 2023-10-17 expires 2026-12-31
+C106997,Tax form expiring,Medium,W-8BEN signed 2023-08-22 expires 2026-12-31
+C107009,Tax form expiring,Medium,W-8BEN signed 2023-06-14 expires 2026-12-31
+C107056,Tax form expiring,Medium,W-8BEN signed 2023-12-26 expires 2026-12-31
+C107075,Tax form expiring,Medium,W-8BEN signed 2023-09-26 expires 2026-12-31
+C107078,Periodic review overdue,Medium,"Low risk, due 2026-03-02, 289 days overdue"
+C107143,Tax form expiring,Medium,W-8BEN signed 2023-12-22 expires 2026-12-31
+C107188,Beneficial ownership cert missing,High,"Legal entity, no BO certification"
+C107221,Tax form expiring,Medium,W-8BEN signed 2023-12-06 expires 2026-12-31
+C107222,Tax form expiring,Medium,W-8BEN signed 2023-11-30 expires 2026-12-31
+C107309,Tax form expiring,Medium,W-8BEN signed 2023-08-23 expires 2026-12-31
+C107331,Tax form expiring,Medium,W-8BEN signed 2023-06-27 expires 2026-12-31
+C107345,Tax form expiring,Medium,W-8BEN signed 2023-10-08 expires 2026-12-31
+C107466,Tax form expiring,Medium,W-8BEN signed 2023-11-25 expires 2026-12-31
+C107484,Tax form expiring,Medium,W-8BEN signed 2023-10-18 expires 2026-12-31
+C107518,Periodic review overdue,Medium,"Medium risk, due 2026-07-19, 150 days overdue"
+C107525,Tax form expiring,Medium,W-8BEN signed 2023-12-31 expires 2026-12-31
+C107581,Tax form expiring,Medium,W-8BEN signed 2023-11-28 expires 2026-12-31
+C107586,Tax form expiring,Medium,W-8BEN-E signed 2023-02-09 expires 2026-12-31
+C107628,Tax form expiring,Medium,W-8BEN signed 2023-09-07 expires 2026-12-31
+C107683,Tax form expiring,Medium,W-8BEN signed 2023-09-04 expires 2026-12-31
+C107685,Tax form expiring,Medium,W-8BEN signed 2023-10-04 expires 2026-12-31
+C107747,Tax form expiring,Medium,W-8BEN signed 2023-07-08 expires 2026-12-31
+C107782,Tax form expiring,Medium,W-8BEN signed 2023-06-24 expires 2026-12-31
+C107804,Tax form expiring,Medium,W-8BEN signed 2023-09-23 expires 2026-12-31
+C107818,Tax form expiring,Medium,W-8BEN signed 2023-12-20 expires 2026-12-31
+C107832,Periodic review overdue,Medium,"Low risk, due 2026-05-03, 227 days overdue"
+C107859,Periodic review overdue,Medium,"Low risk, due 2026-07-22, 147 days overdue"
+C107864,Periodic review overdue,Medium,"Low risk, due 2026-09-06, 101 days overdue"
+C107876,Tax form expiring,Medium,W-8BEN signed 2023-10-23 expires 2026-12-31
+C107906,Periodic review overdue,Medium,"Medium risk, due 2026-10-08, 69 days overdue"
+C107969,Periodic review overdue,Medium,"Medium risk, due 2026-06-23, 176 days overdue"
+C107979,Tax form expiring,Medium,W-8BEN signed 2023-07-28 expires 2026-12-31
+C108018,Tax form expiring,Medium,W-8BEN signed 2023-10-02 expires 2026-12-31
+C108021,Tax form expiring,Medium,W-8BEN signed 2023-09-04 expires 2026-12-31
+C108031,Tax form expiring,Medium,W-8BEN signed 2023-10-28 expires 2026-12-31
+C108071,Periodic review overdue,Medium,"Medium risk, due 2026-03-02, 289 days overdue"
+C108103,Tax form expiring,Medium,W-8BEN-E signed 2023-06-01 expires 2026-12-31
+C108112,Tax form expiring,Medium,W-8BEN signed 2023-09-28 expires 2026-12-31
+C108122,Periodic review overdue,Medium,"Low risk, due 2026-06-04, 195 days overdue"
+C108154,Periodic review overdue,Medium,"Low risk, due 2026-03-13, 278 days overdue"
+C108169,Tax form expiring,Medium,W-8BEN signed 2023-12-13 expires 2026-12-31
+C108213,Tax form expiring,Medium,W-8BEN signed 2023-07-31 expires 2026-12-31
+C108267,Beneficial ownership cert missing,High,"Legal entity, no BO certification"
+C108268,Tax form expiring,Medium,W-8BEN signed 2023-07-17 expires 2026-12-31
+C108283,Tax form expiring,Medium,W-8BEN signed 2023-09-30 expires 2026-12-31
+C108339,Tax form expiring,Medium,W-8BEN signed 2023-07-16 expires 2026-12-31
+C108343,Tax form expiring,Medium,W-8BEN signed 2023-07-21 expires 2026-12-31
+C108371,Periodic review overdue,Medium,"Low risk, due 2026-08-28, 110 days overdue"
+C108553,Tax form expiring,Medium,W-8BEN signed 2023-03-02 expires 2026-12-31
+C108563,Tax form expiring,Medium,W-8BEN signed 2023-10-08 expires 2026-12-31
+C108565,Tax form expiring,Medium,W-8BEN signed 2023-07-17 expires 2026-12-31
+C108570,Tax form expiring,Medium,W-8BEN-E signed 2023-11-08 expires 2026-12-31
+C108595,Tax form expiring,Medium,W-8BEN signed 2023-08-28 expires 2026-12-31
+C108612,Tax form expiring,Medium,W-8BEN signed 2023-06-10 expires 2026-12-31
+C108668,Tax form expiring,Medium,W-8BEN signed 2023-09-27 expires 2026-12-31
+C108673,Tax form expiring,Medium,W-8BEN signed 2023-09-27 expires 2026-12-31
+C108739,Tax form expiring,Medium,W-8BEN-E signed 2023-09-26 expires 2026-12-31
+C108789,Tax form expiring,Medium,W-8BEN signed 2023-11-12 expires 2026-12-31
+C108852,Tax form expiring,Medium,W-8BEN signed 2023-11-24 expires 2026-12-31
+C108900,Tax form expiring,Medium,W-8BEN signed 2023-11-07 expires 2026-12-31
+C108971,Tax form expiring,Medium,W-8BEN signed 2023-08-28 expires 2026-12-31
+C108994,Tax form expiring,Medium,W-8BEN signed 2023-08-17 expires 2026-12-31
+C109025,Tax form expiring,Medium,W-8BEN signed 2023-09-15 expires 2026-12-31
+C109037,Tax form expiring,Medium,W-8BEN signed 2023-06-19 expires 2026-12-31
+C109078,Tax form expiring,Medium,W-8BEN signed 2023-07-14 expires 2026-12-31
+C109109,Tax form expiring,Medium,W-8BEN signed 2023-12-23 expires 2026-12-31
+C109166,Tax form expiring,Medium,W-8BEN signed 2023-10-31 expires 2026-12-31
+C109208,Tax form expiring,Medium,W-8BEN signed 2023-07-19 expires 2026-12-31
+C109267,Tax form expiring,Medium,W-8BEN signed 2023-12-07 expires 2026-12-31
+C109380,Tax form expiring,Medium,W-8BEN signed 2023-12-08 expires 2026-12-31
+C109429,Tax form expiring,Medium,W-8BEN signed 2023-06-30 expires 2026-12-31
+C109489,Periodic review overdue,Medium,"Low risk, due 2026-09-09, 98 days overdue"
+C109511,Tax form expiring,Medium,W-8BEN signed 2023-11-27 expires 2026-12-31
+C109525,Tax form expiring,Medium,W-8BEN signed 2023-10-07 expires 2026-12-31
+C109556,Tax form expiring,Medium,W-8BEN signed 2023-08-07 expires 2026-12-31
+C109603,Tax form expiring,Medium,W-8BEN signed 2023-07-08 expires 2026-12-31
+C109623,Tax form expiring,Medium,W-8BEN signed 2023-10-27 expires 2026-12-31
+C109635,Tax form expiring,Medium,W-8BEN signed 2023-06-11 expires 2026-12-31
+C109644,Tax form expiring,Medium,W-8BEN signed 2023-10-07 expires 2026-12-31
+C109656,Tax form expiring,Medium,W-8BEN signed 2023-10-11 expires 2026-12-31
+C109676,Tax form expiring,Medium,W-8BEN signed 2023-07-28 expires 2026-12-31
+C109677,Tax form expiring,Medium,W-8BEN signed 2023-12-12 expires 2026-12-31
+C109695,Tax form expiring,Medium,W-8BEN signed 2023-06-29 expires 2026-12-31
+C109771,Tax form expiring,Medium,W-8BEN signed 2023-08-23 expires 2026-12-31
+C109873,Periodic review overdue,Medium,"Low risk, due 2026-11-02, 44 days overdue"
+C109906,Tax form expiring,Medium,W-8BEN signed 2023-06-07 expires 2026-12-31
+C109922,Tax form expiring,Medium,W-8BEN signed 2023-11-15 expires 2026-12-31

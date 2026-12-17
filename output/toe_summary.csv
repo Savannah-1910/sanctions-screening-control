@@ -1,0 +1,11 @@
+,value
+sample_size,25
+exceptions,0
+conclusion,"Effective with exceptions - sample clean, but population analytics found 59 late L1 dispositions and 29 without rationale; issue raised"
+failed_attributes,{}
+population,1485
+late_L1,59
+late_L1_pct,0.04
+missing_rationale,29
+missing_rationale_pct,0.02
+late_by_analyst,"{'L1-01': 10, 'L1-02': 8, 'L1-03': 9, 'L1-04': 7, 'L1-05': 9, 'L1-06': 3, 'L1-07': 7, 'L1-08': 6}"

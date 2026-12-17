@@ -1,0 +1,6 @@
+check,severity,exceptions,planted,planted_found
+C1 not screened in latest run,High,12,12,12
+C2 stale list version,High,6,6,6
+C3 screened after account opening,Medium,8,8,8
+C4 orphan log record,Low,4,4,4
+"C5 renamed, not rescreened",High,5,5,5
